@@ -1,3 +1,10 @@
+## [1.1.184](https://github.com/alessandro-marcantoni/mas-organization-backend/compare/v1.1.183...v1.1.184) (2026-12-10)
+
+
+### Bug Fixes
+
+* **deps:** update dependency io.vertx:vertx-lang-kotlin to v5.2.4 ([#487](https://github.com/alessandro-marcantoni/mas-organization-backend/issues/487)) ([203270d](https://github.com/alessandro-marcantoni/mas-organization-backend/commit/203270d27fea90114d10348357c48c0e0f4db69d))
+
 ## [1.1.183](https://github.com/alessandro-marcantoni/mas-organization-backend/compare/v1.1.182...v1.1.183) (2026-12-09)
 
 
