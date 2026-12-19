@@ -1,3 +1,10 @@
+## [1.1.186](https://github.com/alessandro-marcantoni/mas-organization-backend/compare/v1.1.185...v1.1.186) (2026-12-19)
+
+
+### Bug Fixes
+
+* **deps:** update dependency io.vertx:vertx-core to v5.2.5 ([#492](https://github.com/alessandro-marcantoni/mas-organization-backend/issues/492)) ([c546e05](https://github.com/alessandro-marcantoni/mas-organization-backend/commit/c546e05595469aed83d6e1836e058e9ea1cfe23c))
+
 ## [1.1.185](https://github.com/alessandro-marcantoni/mas-organization-backend/compare/v1.1.184...v1.1.185) (2026-12-12)
 
 
